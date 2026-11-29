@@ -1,16 +1,35 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kairos — 让天下没有难学的知识</title></head>
-<body style="font-family:ui-sans-serif,system-ui;background:#0b0b0b;color:#a3a3a3;
-             display:grid;place-items:center;min-height:100vh;margin:0">
-  <main style="max-width:560px;padding:32px">
-    <h1 style="color:#e6e6e6;font-size:20px">让天下没有难学的知识</h1>
-    <p>纸飞机俯冲只是起点。点击“播放完整流程”或选中阶段，画面会依次展示如何观察、定义问题、建立假设、做公平比较、依据证据修正，再把方法迁移到纸桥的新问题；实验结果不预设。</p>
-    <ul style="line-height:2">
-      <li><a href="learning-loop-light.html" style="color:#3e63dd">Fig 03 — The Learning Loop</a> (light)</li>
-      <li><a href="learning-loop.html"       style="color:#6b9bff">Fig 03 — The Learning Loop</a> (dark)</li>
-      <li><a href="reactor-scram.html"       style="color:#6b9bff">Fig 1 — The Reactor That Won't Turn Cold</a> (dark)</li>
-      <li><a href="reactor-scram-light.html" style="color:#3e63dd">Fig 1 — The Reactor That Won't Turn Cold</a> (light)</li>
-    </ul>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e9">
+  <title>The Learning Loop — Kairos</title>
+  <style>
+    :root{color-scheme:light;--paper:#f4f1e9;--ink:#242522;--muted:#77776f;--line:#d9d5ca;--blue:#4268a8}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font:16px/1.7 ui-sans-serif,system-ui,-apple-system,sans-serif;display:grid;place-items:center;padding:28px}
+    main{width:min(100%,680px);padding:clamp(24px,6vw,56px);border:1px solid var(--line);background:rgba(255,255,255,.32)}
+    .eyebrow{font:11px/1.4 ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+    h1{font-size:clamp(34px,7vw,56px);line-height:1.05;letter-spacing:-.045em;margin:18px 0}
+    p{color:var(--muted);max-width:54ch}
+    nav{display:grid;gap:12px;margin-top:32px}
+    a{display:flex;justify-content:space-between;gap:16px;padding:16px 18px;border:1px solid var(--line);color:var(--ink);text-decoration:none;background:rgba(255,255,255,.45)}
+    a:hover,a:focus-visible{border-color:var(--blue);outline:none}
+    a span:last-child{color:var(--blue)}
+    footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">KAIROS · LEARNING BY EXPLORING</div>
+    <h1>The Learning Loop</h1>
+    <p>从纸飞机俯冲开始，沿着观察、提问、建模、公平比较、依据证据修正，直到把方法迁移到新问题。选择一种阅读主题，进入六幕互动演示。</p>
+    <nav aria-label="选择页面主题">
+      <a href="learning-loop-light.html"><span>浅色主题 · Light</span><span>进入 →</span></a>
+      <a href="learning-loop.html"><span>深色主题 · Dark</span><span>进入 →</span></a>
+    </nav>
+    <footer>Learning method and interactive figure by Kairos. Build. Learn. Share.</footer>
   </main>
-</body></html>
+</body>
+</html>
