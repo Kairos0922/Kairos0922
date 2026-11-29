@@ -13,31 +13,37 @@
 
 ### Ideas into systems. Systems into understanding.
 
-I’m **Kairos**, an independent builder exploring AI agents and intelligent systems. I build tools that make agents useful beyond the chat window, and visual experiments that make complex ideas easier to understand.
+I’m **Kairos**, an independent builder exploring AI agents and intelligent systems. I build practical agent infrastructure, interactive interfaces, and tools for evaluating whether AI systems work as intended.
 
 > 让天下没有难学的知识。
 
 ## Selected work
 
-### 01 / Agents, within reach
+### 01 / Evaluation, with evidence
+
+**[evaluation-dataset-builder](https://github.com/Kairos0922/evaluation-dataset-builder)**
+
+An Agent Skill for building and maintaining evaluation datasets for agents, skills, APIs, and workflows. It turns product knowledge and operating rules into traceable scenarios, test cases, decision contracts, and quality assessments. Version 0.0.2 is released; its documentation distinguishes completed engineering checks from evidence that still requires real-world validation.
+
+<sub>Python &nbsp; / &nbsp; Agent Skills &nbsp; / &nbsp; Evaluation methodology &nbsp; / &nbsp; Quality assurance</sub>
+
+### 02 / Interfaces, made intelligent
+
+**[intelligent-ui](https://github.com/Kairos0922/intelligent-ui)**
+
+A host-neutral SDK for interactive answer surfaces in agent chat. It turns model output into validated UI blocks while leaving the host application's chat shell intact, with adapters for React, MCP Apps, the Vercel AI SDK, and DeepSeek Harness.
+
+<sub>TypeScript &nbsp; / &nbsp; UI runtime &nbsp; / &nbsp; Agent interfaces &nbsp; / &nbsp; MCP Apps</sub>
+
+### 03 / Agents, within reach
 
 **[dsh-wechat-bridge](https://github.com/Kairos0922/dsh-wechat-bridge)**
 
-Turn WeChat into a mobile control surface for DeepSeek Harness through Tencent’s official iLink. This TypeScript bridge routes across modes, keeps people in approval loops, manages rate-aware queues, and exposes web settings for practical remote operation.
+Turn WeChat into a mobile control surface for DeepSeek Harness through Tencent’s official iLink channel. The TypeScript bridge supports multi-mode routing, media exchange, per-user sessions, approval flows, and rate-aware message delivery.
 
 <sub>TypeScript &nbsp; / &nbsp; Agent routing &nbsp; / &nbsp; Human approvals &nbsp; / &nbsp; WeChat</sub>
 
-### 02 / Knowledge, made visible
-
-**[knowledge-video-studio](https://github.com/Kairos0922/knowledge-video-studio)**
-
-An evidence-minded pipeline for animated science explainers: research, scripting, voiceover, rendering, and QC move through explicit human-approval points. Built in JavaScript, it uses browser DOM, SVG, and GSAP to turn checked claims into watchable visual narratives.
-
-<sub>JavaScript &nbsp; / &nbsp; Browser rendering &nbsp; / &nbsp; Fact checking &nbsp; / &nbsp; Human checkpoints</sub>
-
 ## A learning method
-
-### 03 / The learning loop
 
 <a href="https://kairos0922.github.io/Kairos0922/learning-loop-light.html">
   <img src="assets/learning-loop.gif" alt="Six linked learning scenes: observe a paper-plane dive, frame a question, form a model, run a fair test, revise from evidence, and transfer the method to a new problem." width="100%">
@@ -59,7 +65,7 @@ A six-scene explainer of the learning loop: observe a phenomenon, frame a testab
 
 ## Toolbox
 
-`TypeScript` &nbsp; `JavaScript` &nbsp; `Node.js` &nbsp; `Python` &nbsp; `Vue` &nbsp; `Angular` &nbsp; `Git`
+`TypeScript` &nbsp; `JavaScript` &nbsp; `Python` &nbsp; `Node.js` &nbsp; `HTML / SVG` &nbsp; `Git`
 
 ---
 
